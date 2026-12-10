@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Coding Interview Gym</title>
+  <desc id="d">About 600 LeetCode and AlgoExpert problems solved in Swift and Python, organised by topic.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#171c26"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .mono{font-family:SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .tok{font-size:15px;fill:#fff;opacity:0;animation:drift 14s linear infinite}
+    .lift{animation:lift 2.4s cubic-bezier(.45,0,.25,1) infinite}
+    .sweat{animation:sweat 2.4s ease-in infinite;opacity:0}
+    .l1{animation:cyc 9s infinite}.l2{animation:cyc 9s 3s infinite}.l3{animation:cyc 9s 6s infinite}
+    .l1,.l2,.l3{opacity:0}
+    .cursor{animation:blink 1s steps(1) infinite}
+    .ring{transform:rotate(-90deg);transform-box:fill-box;transform-origin:center}
+    .lc{stroke-dasharray:440;stroke-dashoffset:440;animation:fillLc 2.2s .3s cubic-bezier(.2,.7,.2,1) forwards}
+    .ae{stroke-dasharray:345;stroke-dashoffset:345;animation:fillAe 2.2s .6s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes drift{0%{opacity:0;transform:translateY(30px)}15%{opacity:.10}85%{opacity:.10}100%{opacity:0;transform:translateY(-90px)}}
+    @keyframes lift{0%,100%{transform:translateY(18px)}45%,60%{transform:translateY(-14px)}}
+    @keyframes sweat{0%,40%{opacity:0;transform:translateY(0)}55%{opacity:.9}100%{opacity:0;transform:translateY(26px)}}
+    @keyframes cyc{0%{opacity:0;transform:translateY(8px)}6%,30%{opacity:1;transform:translateY(0)}36%,100%{opacity:0;transform:translateY(-8px)}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes fillLc{to{stroke-dashoffset:66}}
+    @keyframes fillAe{to{stroke-dashoffset:293}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.l1{opacity:1}.lc{stroke-dashoffset:66}.ae{stroke-dashoffset:293}}
+  </style>
+  <rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="18" fill="url(#grid)"/>
+
+  <!-- drifting algorithm tokens -->
+  <g class="mono">
+    <text class="tok" x="70" y="380">O(log n)</text>
+    <text class="tok" x="300" y="80" style="animation-delay:-3s">dp[i][j]</text>
+    <text class="tok" x="520" y="392" style="animation-delay:-6s">heapq.heappush</text>
+    <text class="tok" x="640" y="70" style="animation-delay:-9s">while lo &lt; hi:</text>
+    <text class="tok" x="1100" y="40" style="animation-delay:-2s">BFS</text>
+    <text class="tok" x="860" y="60" style="animation-delay:-11s">slow, fast</text>
+    <text class="tok" x="430" y="330" style="animation-delay:-5s">union(a, b)</text>
+    <text class="tok" x="880" y="300" style="animation-delay:-7s">memo</text>
+  </g>
+
+  <!-- dumbbell -->
+  <g transform="translate(70 120)">
+    <g class="lift">
+      <rect x="0" y="52" width="120" height="10" rx="5" fill="#9aa3b5"/>
+      <rect x="6" y="22" width="18" height="70" rx="5" fill="#FFA116"/>
+      <rect x="26" y="32" width="12" height="50" rx="4" fill="#ffb84d"/>
+      <rect x="96" y="22" width="18" height="70" rx="5" fill="#2f80ed"/>
+      <rect x="82" y="32" width="12" height="50" rx="4" fill="#5b9cf2"/>
+    </g>
+    <path class="sweat" d="M134 58 q4 8 0 12 q-4 -4 0 -12z" fill="#5b9cf2"/>
+  </g>
+
+  <g class="sans">
+    <text x="232" y="128" font-size="14" font-weight="600" letter-spacing="3" fill="#FFA116">LEETCODE · ALGOEXPERT · SWIFT · PYTHON</text>
+    <text x="230" y="196" font-size="58" font-weight="800" fill="#fff">Coding Interview Gym</text>
+    <g font-size="24" fill="#c9cfdb">
+      <text class="l1" x="232" y="244">Two pointers. Sliding windows. Graphs. DP.<tspan class="cursor" fill="#FFA116"> ▍</tspan></text>
+      <text class="l2" x="232" y="244">600+ problems, solved and sorted by pattern.<tspan class="cursor" fill="#FFA116"> ▍</tspan></text>
+      <text class="l3" x="232" y="244">Pick a topic. Do your reps. Ace the loop.<tspan class="cursor" fill="#FFA116"> ▍</tspan></text>
+    </g>
+    <text x="232" y="282" font-size="16" fill="#8b93a7">Solutions with tutorials, difficulty and notes on what makes each one tricky.</text>
+  </g>
+
+  <!-- rings -->
+  <g transform="translate(232 310)" class="sans">
+    <rect width="198" height="64" rx="14" fill="#FFA116" fill-opacity=".10" stroke="#FFA116" stroke-opacity=".45"/>
+    <text x="20" y="40" font-size="28" font-weight="800" fill="#FFA116">520</text>
+    <text x="84" y="30" font-size="13" fill="#e6e9ef" font-weight="600">LeetCode</text>
+    <text x="84" y="47" font-size="12" fill="#8b93a7">18 topics</text>
+    <rect x="214" width="198" height="64" rx="14" fill="#2f80ed" fill-opacity=".12" stroke="#2f80ed" stroke-opacity=".5"/>
+    <text x="234" y="40" font-size="28" font-weight="800" fill="#5b9cf2">92</text>
+    <text x="284" y="30" font-size="13" fill="#e6e9ef" font-weight="600">AlgoExpert</text>
+    <text x="284" y="47" font-size="12" fill="#8b93a7">14 topics</text>
+    <rect x="428" width="198" height="64" rx="14" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".18"/>
+    <text x="448" y="40" font-size="28" font-weight="800" fill="#fff">2</text>
+    <text x="480" y="30" font-size="13" fill="#e6e9ef" font-weight="600">Languages</text>
+    <text x="480" y="47" font-size="12" fill="#8b93a7">Swift · Python</text>
+  </g>
+
+  <g transform="translate(1075 205)" class="sans">
+    <circle r="70" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="12"/>
+    <circle class="ring lc" r="70" fill="none" stroke="#FFA116" stroke-width="12" stroke-linecap="round"/>
+    <circle r="55" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="10"/>
+    <circle class="ring ae" r="55" fill="none" stroke="#2f80ed" stroke-width="10" stroke-linecap="round"/>
+    <text y="2" text-anchor="middle" font-size="32" font-weight="800" fill="#fff">612</text>
+    <text y="24" text-anchor="middle" font-size="12" fill="#8b93a7" letter-spacing="2">REPS DONE</text>
+  </g>
+</svg>

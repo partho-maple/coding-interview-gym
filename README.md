@@ -1,8 +1,16 @@
+<a id="top"></a>
+
+<p align="center">
+  <img src="assets/hero.svg" alt="Coding Interview Gym — 600+ LeetCode and AlgoExpert problems solved in Swift and Python" width="100%">
+</p>
+
 <h1 align="center">
-  <br>
-  <a href="https://github.com/partho-maple/coding-interview-gym/archive/master.zip"><img src="leetcode.png"></a>
-  <a href="https://github.com/partho-maple/coding-interview-gym/archive/master.zip"><img src="algoexpert.png"></a>
+  <a href="https://github.com/partho-maple/coding-interview-gym/archive/master.zip"><img src="leetcode.png" height="60"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/partho-maple/coding-interview-gym/archive/master.zip"><img src="algoexpert.png" height="60"></a>
 </h1>
+
+<p align="center">
 
 [![GitHub last commit][last-commit-shield]][last-commit-url]
 [![GitHub repo size in bytes][repo-size-shield]][repo-size-url]
@@ -15,6 +23,7 @@
 [![Travis](https://img.shields.io/badge/language-Swift-green.svg)]()
 [![Travis](https://img.shields.io/badge/language-Python-red.svg)]()
 
+</p>
 
 <h4 align="center">This repo contains around 700 (600 Leetcode.com and 100 Algoexpert.io) problems in total, with solutions using Swift and Python</h4>
 
@@ -22,18 +31,16 @@
   This repo contains my solutions to algorithmic problems in <a href="https://leetcode.com/parthobiswas007/">leetcode.com</a> and <a href="https://www.algoexpert.io/questions">algoexpert.io</a> written in <b>Swift</b> and <b>Python</b>.
 </p>
 
-<h4 align="center">Show your support by giving it a STAR</h4>
+<h4 align="center">⭐ Show your support by giving it a STAR ⭐</h4>
 
 <p align="center">
-  <a href="#About">About</a> •
-  <a href="#Topics">Topics</a> •
-  <a href="#Tips">Tips</a> •
-  <a href="#LeetCode">LeetCode.com</a> •
-  <a href="#AlgoExpert">AlgoExpert.io</a> •
-  <a href="#References">References</a>
+  <a href="#about">About</a> •
+  <a href="#topics">Topics</a> •
+  <a href="#tips">Tips</a> •
+  <a href="#leetcode">LeetCode.com</a> •
+  <a href="#algoexpert">AlgoExpert.io</a> •
+  <a href="#references">References</a>
 </p>
-
----
 
 ---
 
@@ -41,7 +48,40 @@
 
 I have solved quite a number of problems from several topics. See the below table for further details.
 
+<p align="center">
+  <img src="assets/topics.svg" alt="Bar chart of problems solved per topic: LeetCode 520 across 18 topics, AlgoExpert 92 across 14 topics" width="100%">
+</p>
+
 ## Topics
+
+> **Pick your workout.** Click a topic to jump straight to its problem table, then hit *“Leetcode problems with solutions and tutorials/videos”* to open it.
+
+<details open>
+<summary><b>🏋️ LeetCode — 18 topics</b></summary>
+<br>
+
+<table>
+<tr><td align="center" width="16%">🧮<br><a href="#1-arrays--hashmap-set"><b>Arrays · HashMap · Set</b></a><br><sub>94 problems</sub></td><td align="center" width="16%">🔤<br><a href="#2-string"><b>String</b></a><br><sub>50 problems</sub></td><td align="center" width="16%">🔗<br><a href="#3-linked-list"><b>Linked List</b></a><br><sub>30 problems</sub></td><td align="center" width="16%">📚<br><a href="#4--stack-queue"><b>Stack · Queue</b></a><br><sub>21 problems</sub></td><td align="center" width="16%">⛰️<br><a href="#5-heaps"><b>Heaps</b></a><br><sub>20 problems</sub></td><td align="center" width="16%">🔍<br><a href="#6-binary-search"><b>Binary Search</b></a><br><sub>35 problems</sub></td></tr>
+<tr><td align="center" width="16%">🌳<br><a href="#7-binary-tree"><b>Binary Tree</b></a><br><sub>45 problems</sub></td><td align="center" width="16%">🌲<br><a href="#8-binary-search-tree"><b>Binary Search Tree</b></a><br><sub>16 problems</sub></td><td align="center" width="16%">🎋<br><a href="#9-n-ary-tree"><b>N-Ary Tree</b></a><br><sub>6 problems</sub></td><td align="center" width="16%">🪵<br><a href="#10-tree"><b>Tree</b></a><br><sub>1 problems</sub></td><td align="center" width="16%">🔠<br><a href="#11-tries"><b>Tries</b></a><br><sub>7 problems</sub></td><td align="center" width="16%">🕸️<br><a href="#12-graphs"><b>Graphs</b></a><br><sub>54 problems</sub></td></tr>
+<tr><td align="center" width="16%">🔁<br><a href="#13-recursion-iteration"><b>Recursion · Iteration</b></a><br><sub>3 problems</sub></td><td align="center" width="16%">↩️<br><a href="#14-backtracking"><b>Backtracking</b></a><br><sub>23 problems</sub></td><td align="center" width="16%">🤑<br><a href="#15-greedy"><b>Greedy</b></a><br><sub>21 problems</sub></td><td align="center" width="16%">🧩<br><a href="#16-dynamic-programming"><b>Dynamic Programming</b></a><br><sub>63 problems</sub></td><td align="center" width="16%">⚙️<br><a href="#17-bit-manipulation"><b>Bit Manipulation</b></a><br><sub>15 problems</sub></td><td align="center" width="16%">🎲<br><a href="#18-miscellaneous-line-swap-binary-indexed-tree-segment-tree-minimax-math-avl-tree-red-black-tree-interval-tree-etc"><b>Miscellaneous</b></a><br><sub>16 problems</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>🤸 AlgoExpert — 14 topics</b></summary>
+<br>
+
+<table>
+<tr><td align="center" width="14%">🧮<br><a href="#1-arrays"><b>Arrays</b></a><br><sub>14 problems</sub></td><td align="center" width="14%">🌲<br><a href="#2-binary-search-tree"><b>Binary Search Tree</b></a><br><sub>6 problems</sub></td><td align="center" width="14%">🌳<br><a href="#3-binary-tree"><b>Binary Tree</b></a><br><sub>6 problems</sub></td><td align="center" width="14%">🧩<br><a href="#4-dynamic-programming"><b>Dynamic Programming</b></a><br><sub>15 problems</sub></td><td align="center" width="14%">🏆<br><a href="#5-famous-algorithm"><b>Famous Algorithms</b></a><br><sub>3 problems</sub></td><td align="center" width="14%">🕸️<br><a href="#6-graphs"><b>Graphs</b></a><br><sub>8 problems</sub></td><td align="center" width="14%">⛰️<br><a href="#7-heaps"><b>Heaps</b></a><br><sub>2 problems</sub></td></tr>
+<tr><td align="center" width="14%">🔗<br><a href="#8-linked-list"><b>Linked List</b></a><br><sub>6 problems</sub></td><td align="center" width="14%">🔁<br><a href="#9-recursion"><b>Recursion</b></a><br><sub>8 problems</sub></td><td align="center" width="14%">🔍<br><a href="#10-searching"><b>Searching</b></a><br><sub>6 problems</sub></td><td align="center" width="14%">📊<br><a href="#11-sorting"><b>Sorting</b></a><br><sub>6 problems</sub></td><td align="center" width="14%">📚<br><a href="#12-stacks"><b>Stacks</b></a><br><sub>2 problems</sub></td><td align="center" width="14%">🔤<br><a href="#13-string"><b>String</b></a><br><sub>8 problems</sub></td><td align="center" width="14%">🔠<br><a href="#14-tries"><b>Tries</b></a><br><sub>2 problems</sub></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>📋 The original topic list</b></summary>
+
 - Binary Search
 - Binary Search Tree
 - Binary Tree(Segment Tree)
@@ -60,10 +100,19 @@ I have solved quite a number of problems from several topics. See the below tabl
 - Math
 - and more...
 
+</details>
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
 ## Questions from
 
 - [Leetcode](https://leetcode.com)
 - [Algoexpert.io](https://www.algoexpert.io/questions)
+
+</td>
+<td valign="top" width="34%">
 
 ## Other related repos
 
@@ -74,21 +123,35 @@ I have solved quite a number of problems from several topics. See the below tabl
 - [System Design Interview Gym](https://tinyurl.com/2h8aparb)
 - [Object Oriented Design Interview Gym](https://tinyurl.com/uhlp9sc)
 
+</td>
+<td valign="top" width="33%">
+
 ## My leetcode account
 
 - [ParthoBiswas007](https://leetcode.com/ParthoBiswas007/)
 
+</td>
+</tr>
+</table>
+
 ## Tips
+
+<p align="center">
+  <img src="assets/workout.svg" alt="Training plan: read the Golden post, learn a new technique, solve two similar problems in a row, finish the LeetCode cards" width="100%">
+</p>
 
 - Check this **[Golden](https://tinyurl.com/uboo399)** post first.
 - Whenever you solve a new question with some new techniques/algorithms, try to solve atleast 2 similar problem in a row. This way, your understanding to the new techniques/algorithms will be better.
 - Solve all [leetcode cards](https://leetcode.com/explore/learn/)
 
+> [!TIP]
+> In the tables below, the **Remarks** column flags the problems worth a second look (“Very tricky”, “Check again”, “Very important”). Those are your heavy sets.
 
----
+<p align="right"><a href="#top">⬆ back to top</a></p>
 
----
-
+<p align="center">
+  <img src="assets/banner-leetcode.svg" alt="Section 01: LeetCode" width="100%">
+</p>
 
 ## LeetCode
 [![leetcode badge](https://leetcode-badge.chyroc.cn/?name=ParthoBiswas007&leetcode_badge_style=leetcode%20|%20solved/total-{{.solved_question}}/{{.all_question}}-{{if%20le%20.solved_question_rate_float%200.3}}red.svg{{else%20if%20le%20.solved_question_rate_float%200.5}}yellow.svg{{else}}green.svg{{end}}&refresh=true)](https://leetcode.com/ParthoBiswas007/)
@@ -853,6 +916,12 @@ BFS, DFS, Dijkstra, Floyd–Warshall, Bellman-Ford, Kruskal, Prim's, Minimum Spa
 ---
 
 
+<p align="right"><a href="#top">⬆ back to top</a></p>
+
+<p align="center">
+  <img src="assets/banner-algoexpert.svg" alt="Section 02: AlgoExpert" width="100%">
+</p>
+
 ## AlgoExpert
 <b>100 Problems</b>
 
@@ -1122,6 +1191,12 @@ BFS, DFS, Dijkstra, Floyd–Warshall, Bellman-Ford, Kruskal, Prim's, Minimum Spa
 
 ---
 
+
+<p align="right"><a href="#top">⬆ back to top</a></p>
+
+<p align="center">
+  <img src="assets/banner-references.svg" alt="Section 03: References" width="100%">
+</p>
 
 ## References
 
@@ -1437,13 +1512,13 @@ Learn the following modules by heart. Just knowing all of the following items wi
 </p>
 </details>
 
+<p align="right"><a href="#top">⬆ back to top</a></p>
 
+<p align="center">
+  <img src="assets/footer.svg" alt="Keep grinding. One problem a day." width="100%">
+</p>
 
-
-
-
-
-
+<p align="center"><sub>Built rep by rep by <a href="https://www.linkedin.com/in/partho-biswas/">Partho Biswas</a> · If this helped you prep, a ⭐ keeps the gym open.</sub></p>
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->

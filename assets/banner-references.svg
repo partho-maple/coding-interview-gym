@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="References">
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.sweep{animation:sweep 3.2s cubic-bezier(.6,0,.2,1) infinite}
+.gl{font-size:26px;fill:#4cc38a;opacity:.15;animation:hop 2.4s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-260px)}100%{transform:translateX(1260px)}}
+@keyframes hop{0%,100%{opacity:.15;transform:translateY(0)}30%{opacity:.9;transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#4cc38a" stop-opacity="0"/><stop offset=".5" stop-color="#4cc38a" stop-opacity=".9"/><stop offset="1" stop-color="#4cc38a" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="130" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="130" fill="#0d1117"/>
+<rect x="0" y="0" width="8" height="130" fill="#4cc38a"/>
+<rect class="sweep" x="0" y="126" width="240" height="4" fill="url(#sw)"/></g>
+<g class="sans"><text x="44" y="50" font-size="13" font-weight="600" letter-spacing="3" fill="#4cc38a">SECTION 03</text>
+<text x="42" y="90" font-size="34" font-weight="800" fill="#fff">References</text>
+<text x="44" y="114" font-size="14" fill="#8b93a7">Strategies, courses, books, channels and deep dives that helped along the way</text></g><text class="mono gl" x="760" y="78" style="animation-delay:0.00s">¶</text><text class="mono gl" x="840" y="78" style="animation-delay:0.25s">§</text><text class="mono gl" x="920" y="78" style="animation-delay:0.50s">∞</text><text class="mono gl" x="1000" y="78" style="animation-delay:0.75s">✓</text><text class="mono gl" x="1080" y="78" style="animation-delay:1.00s">?</text>
+</svg>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" role="img" aria-labelledby="t d">
+<title id="t">Problems solved per topic</title>
+<desc id="d">LeetCode: Arrays · HashMap · Set 94, Dynamic Programming 63, Graphs 54, String 50, Binary Tree 45, Binary Search 35, Linked List 30, Backtracking 23, Stack · Queue 21, Greedy 21, Heaps 20, Binary Search Tree 16, Miscellaneous 16, Bit Manipulation 15, Tries 7, N-Ary Tree 6, Recursion · Iteration 3, Tree 1. AlgoExpert: Dynamic Programming 15, Arrays 14, Graphs 8, Recursion 8, String 8, Binary Search Tree 6, Binary Tree 6, Linked List 6, Searching 6, Sorting 6, Famous Algorithms 3, Heaps 2, Stacks 2, Tries 2.</desc>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.lab{font-size:13.5px;fill:#c9cfdb}
+.num{font-size:13px;font-weight:700;opacity:0;animation:fade .5s forwards}
+.bar{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:grow 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes fade{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none;transform:none}.num{animation:none;opacity:1}}
+</style>
+<rect width="1200" height="636" rx="18" fill="#0d1117"/>
+<g class="sans">
+<text x="40" y="50" font-size="13" font-weight="600" letter-spacing="3" fill="#FFA116">LEETCODE · 520 PROBLEMS</text>
+<text x="40" y="80" font-size="22" font-weight="700" fill="#fff">Where the reps went</text>
+<text x="790" y="50" font-size="13" font-weight="600" letter-spacing="3" fill="#5b9cf2">ALGOEXPERT · 92 PROBLEMS</text>
+<line x1="760" y1="40" x2="760" y2="606" stroke="#fff" stroke-opacity=".08"/>
+
+<text class="lab" x="220" y="124" text-anchor="end">Arrays · HashMap · Set</text>
+<rect x="230" y="112" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.15s" x="230" y="112" width="470.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:0.95s;fill:#FFA116" x="708.0" y="125">94</text>
+<text class="lab" x="220" y="151" text-anchor="end">Dynamic Programming</text>
+<rect x="230" y="139" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.21s" x="230" y="139" width="315.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.01s;fill:#FFA116" x="553.0" y="152">63</text>
+<text class="lab" x="220" y="178" text-anchor="end">Graphs</text>
+<rect x="230" y="166" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.27s" x="230" y="166" width="270.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.07s;fill:#FFA116" x="508.0" y="179">54</text>
+<text class="lab" x="220" y="205" text-anchor="end">String</text>
+<rect x="230" y="193" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.33s" x="230" y="193" width="250.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.13s;fill:#FFA116" x="488.0" y="206">50</text>
+<text class="lab" x="220" y="232" text-anchor="end">Binary Tree</text>
+<rect x="230" y="220" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.39s" x="230" y="220" width="225.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.19s;fill:#FFA116" x="463.0" y="233">45</text>
+<text class="lab" x="220" y="259" text-anchor="end">Binary Search</text>
+<rect x="230" y="247" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.45s" x="230" y="247" width="175.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.25s;fill:#FFA116" x="413.0" y="260">35</text>
+<text class="lab" x="220" y="286" text-anchor="end">Linked List</text>
+<rect x="230" y="274" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.51s" x="230" y="274" width="150.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.31s;fill:#FFA116" x="388.0" y="287">30</text>
+<text class="lab" x="220" y="313" text-anchor="end">Backtracking</text>
+<rect x="230" y="301" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.57s" x="230" y="301" width="115.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.37s;fill:#FFA116" x="353.0" y="314">23</text>
+<text class="lab" x="220" y="340" text-anchor="end">Stack · Queue</text>
+<rect x="230" y="328" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.63s" x="230" y="328" width="105.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.43s;fill:#FFA116" x="343.0" y="341">21</text>
+<text class="lab" x="220" y="367" text-anchor="end">Greedy</text>
+<rect x="230" y="355" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.69s" x="230" y="355" width="105.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.49s;fill:#FFA116" x="343.0" y="368">21</text>
+<text class="lab" x="220" y="394" text-anchor="end">Heaps</text>
+<rect x="230" y="382" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.75s" x="230" y="382" width="100.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.55s;fill:#FFA116" x="338.0" y="395">20</text>
+<text class="lab" x="220" y="421" text-anchor="end">Binary Search Tree</text>
+<rect x="230" y="409" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.81s" x="230" y="409" width="80.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.61s;fill:#FFA116" x="318.0" y="422">16</text>
+<text class="lab" x="220" y="448" text-anchor="end">Miscellaneous</text>
+<rect x="230" y="436" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.87s" x="230" y="436" width="80.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.67s;fill:#FFA116" x="318.0" y="449">16</text>
+<text class="lab" x="220" y="475" text-anchor="end">Bit Manipulation</text>
+<rect x="230" y="463" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.93s" x="230" y="463" width="75.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.73s;fill:#FFA116" x="313.0" y="476">15</text>
+<text class="lab" x="220" y="502" text-anchor="end">Tries</text>
+<rect x="230" y="490" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.99s" x="230" y="490" width="35.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.79s;fill:#FFA116" x="273.0" y="503">7</text>
+<text class="lab" x="220" y="529" text-anchor="end">N-Ary Tree</text>
+<rect x="230" y="517" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:1.05s" x="230" y="517" width="30.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.85s;fill:#FFA116" x="268.0" y="530">6</text>
+<text class="lab" x="220" y="556" text-anchor="end">Recursion · Iteration</text>
+<rect x="230" y="544" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:1.11s" x="230" y="544" width="15.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.91s;fill:#FFA116" x="253.0" y="557">3</text>
+<text class="lab" x="220" y="583" text-anchor="end">Tree</text>
+<rect x="230" y="571" width="470" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:1.17s" x="230" y="571" width="5.0" height="16" rx="8" fill="#FFA116"/>
+<text class="num" style="animation-delay:1.97s;fill:#FFA116" x="243.0" y="584">1</text>
+<text class="lab" x="950" y="124" text-anchor="end">Dynamic Programming</text>
+<rect x="960" y="112" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.15s" x="960" y="112" width="150.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:0.95s;fill:#5b9cf2" x="1118.0" y="125">15</text>
+<text class="lab" x="950" y="151" text-anchor="end">Arrays</text>
+<rect x="960" y="139" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.21s" x="960" y="139" width="140.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.01s;fill:#5b9cf2" x="1108.0" y="152">14</text>
+<text class="lab" x="950" y="178" text-anchor="end">Graphs</text>
+<rect x="960" y="166" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.27s" x="960" y="166" width="80.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.07s;fill:#5b9cf2" x="1048.0" y="179">8</text>
+<text class="lab" x="950" y="205" text-anchor="end">Recursion</text>
+<rect x="960" y="193" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.33s" x="960" y="193" width="80.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.13s;fill:#5b9cf2" x="1048.0" y="206">8</text>
+<text class="lab" x="950" y="232" text-anchor="end">String</text>
+<rect x="960" y="220" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.39s" x="960" y="220" width="80.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.19s;fill:#5b9cf2" x="1048.0" y="233">8</text>
+<text class="lab" x="950" y="259" text-anchor="end">Binary Search Tree</text>
+<rect x="960" y="247" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.45s" x="960" y="247" width="60.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.25s;fill:#5b9cf2" x="1028.0" y="260">6</text>
+<text class="lab" x="950" y="286" text-anchor="end">Binary Tree</text>
+<rect x="960" y="274" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.51s" x="960" y="274" width="60.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.31s;fill:#5b9cf2" x="1028.0" y="287">6</text>
+<text class="lab" x="950" y="313" text-anchor="end">Linked List</text>
+<rect x="960" y="301" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.57s" x="960" y="301" width="60.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.37s;fill:#5b9cf2" x="1028.0" y="314">6</text>
+<text class="lab" x="950" y="340" text-anchor="end">Searching</text>
+<rect x="960" y="328" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.63s" x="960" y="328" width="60.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.43s;fill:#5b9cf2" x="1028.0" y="341">6</text>
+<text class="lab" x="950" y="367" text-anchor="end">Sorting</text>
+<rect x="960" y="355" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.69s" x="960" y="355" width="60.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.49s;fill:#5b9cf2" x="1028.0" y="368">6</text>
+<text class="lab" x="950" y="394" text-anchor="end">Famous Algorithms</text>
+<rect x="960" y="382" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.75s" x="960" y="382" width="30.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.55s;fill:#5b9cf2" x="998.0" y="395">3</text>
+<text class="lab" x="950" y="421" text-anchor="end">Heaps</text>
+<rect x="960" y="409" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.81s" x="960" y="409" width="20.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.61s;fill:#5b9cf2" x="988.0" y="422">2</text>
+<text class="lab" x="950" y="448" text-anchor="end">Stacks</text>
+<rect x="960" y="436" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.87s" x="960" y="436" width="20.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.67s;fill:#5b9cf2" x="988.0" y="449">2</text>
+<text class="lab" x="950" y="475" text-anchor="end">Tries</text>
+<rect x="960" y="463" width="150" height="16" rx="8" fill="#fff" fill-opacity=".04"/>
+<rect class="bar" style="animation-delay:0.93s" x="960" y="463" width="20.0" height="16" rx="8" fill="#2f80ed"/>
+<text class="num" style="animation-delay:1.73s;fill:#5b9cf2" x="988.0" y="476">2</text>
+<text x="790" y="528" font-size="13" fill="#8b93a7">Counts come straight from the</text>
+<text x="790" y="548" font-size="13" fill="#8b93a7">tables below.</text>
+</g></svg>

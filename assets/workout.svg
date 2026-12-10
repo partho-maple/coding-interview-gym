@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="t d">
+<title id="t">Training plan</title><desc id="d">1 read the Golden post, 2 learn a new technique, 3 solve two similar problems in a row, 4 finish the LeetCode explore cards.</desc>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.mono{font-family:SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.card{animation:glow 2.8s ease-in-out infinite}
+.flow{stroke-width:3;fill:none;stroke-dasharray:4 5;animation:dash .8s linear infinite}
+@keyframes glow{0%,100%{opacity:.75}25%{opacity:1}}
+@keyframes dash{to{stroke-dashoffset:-18}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="230" rx="18" fill="#0d1117"/>
+<g class="sans"><text x="40" y="46" font-size="13" font-weight="600" letter-spacing="3" fill="#FFA116">THE TRAINING PLAN</text><g class="card" style="animation-delay:0.0s"><rect x="40" y="70" width="255" height="120" rx="14" fill="#161b26" stroke="#FFA116" stroke-opacity=".55"/>
+<text x="60" y="108" class="mono" font-size="26" font-weight="700" fill="#FFA116">01</text>
+<text x="60" y="142" font-size="17" font-weight="700" fill="#fff">Read the Golden post</text>
+<text x="60" y="166" font-size="13" fill="#8b93a7">Start with the curated guide</text></g><path class="flow" d="M298 130 H322" stroke="#FFA116"/><g class="card" style="animation-delay:0.7s"><rect x="325" y="70" width="255" height="120" rx="14" fill="#161b26" stroke="#ffb84d" stroke-opacity=".55"/>
+<text x="345" y="108" class="mono" font-size="26" font-weight="700" fill="#ffb84d">02</text>
+<text x="345" y="142" font-size="17" font-weight="700" fill="#fff">Learn a new technique</text>
+<text x="345" y="166" font-size="13" fill="#8b93a7">Pick one pattern per session</text></g><path class="flow" d="M583 130 H607" stroke="#ffb84d"/><g class="card" style="animation-delay:1.4s"><rect x="610" y="70" width="255" height="120" rx="14" fill="#161b26" stroke="#5b9cf2" stroke-opacity=".55"/>
+<text x="630" y="108" class="mono" font-size="26" font-weight="700" fill="#5b9cf2">03</text>
+<text x="630" y="142" font-size="17" font-weight="700" fill="#fff">Solve 2 similar in a row</text>
+<text x="630" y="166" font-size="13" fill="#8b93a7">Repetition makes it stick</text></g><path class="flow" d="M868 130 H892" stroke="#5b9cf2"/><g class="card" style="animation-delay:2.1s"><rect x="895" y="70" width="255" height="120" rx="14" fill="#161b26" stroke="#4cc38a" stroke-opacity=".55"/>
+<text x="915" y="108" class="mono" font-size="26" font-weight="700" fill="#4cc38a">04</text>
+<text x="915" y="142" font-size="17" font-weight="700" fill="#fff">Finish the LeetCode cards</text>
+<text x="915" y="166" font-size="13" fill="#8b93a7">Cover every data structure</text></g></g>
+</svg>
