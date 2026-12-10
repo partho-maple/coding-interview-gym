@@ -154,7 +154,11 @@ I have solved quite a number of problems from several topics. See the below tabl
 </p>
 
 ## LeetCode
-[![leetcode badge](https://leetcode-badge.chyroc.cn/?name=ParthoBiswas007&leetcode_badge_style=leetcode%20|%20solved/total-{{.solved_question}}/{{.all_question}}-{{if%20le%20.solved_question_rate_float%200.3}}red.svg{{else%20if%20le%20.solved_question_rate_float%200.5}}yellow.svg{{else}}green.svg{{end}}&refresh=true)](https://leetcode.com/ParthoBiswas007/)
+<p align="center">
+  <a href="https://leetcode.com/ParthoBiswas007/"><img src="https://leetcard.jacoblin.cool/ParthoBiswas007?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats for ParthoBiswas007" width="500"></a>
+  <br>
+  <a href="https://leetcode.com/ParthoBiswas007/"><img src="https://img.shields.io/badge/LeetCode-ParthoBiswas007-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile ParthoBiswas007"></a>
+</p>
 
 
 ### 1. [Arrays](https://leetcode.com/explore/learn/card/array-and-string/) , [HashMap](https://leetcode.com/explore/learn/card/hash-table/), Set
