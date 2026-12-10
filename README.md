@@ -1156,6 +1156,7 @@ Check this **[Golden](https://tinyurl.com/uboo399)** posts first.
 17. **[Tech Interview Handbook](https://tinyurl.com/rofaykt)**
 18. [Complete Introduction to the 30 Most Essential Data Structures & Algorithms](https://tinyurl.com/y6e8klgj)
 19. [How to Solve Any Code Challenge or Algorithm](https://tinyurl.com/y3staja5)
+20. [Grokking the Coding Interview: the 41 coding patterns and how to recognize them](https://github.com/design-gurus/grokking-coding-interview)
 
 </p>
 </details>
